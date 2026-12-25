@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.mubarizabdurab.neshan",
+      "sha256_cert_fingerprints": [
+        "B8:4B:3B:F1:20:7B:27:07:77:BD:61:8F:00:16:97:9F:41:DC:B6:66:64:95:46:31:8E:52:62:98:A5:37:E8:83"
+      ]
+    }
+  }
+]
